@@ -1,0 +1,60 @@
+cmake:
+  application:
+    configuration-dir: 'C:/3.1.0/mater_light_bulb/sysbuild/mcuboot'
+    source-dir: 'C:/ncs/v3.1.0/bootloader/mcuboot/boot/zephyr'
+  board:
+    name: 'xiao_nrf54l15'
+    path:
+     - 'C:/GitHub/platform-seeedboards/zephyr/boards/arm/xiao_nrf54l15'
+    qualifiers: 'nrf54l15/cpuapp'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - 'C:/ncs/v3.1.0/nrf/dts/bindings'
+     - 'C:/ncs/v3.1.0/zephyr/dts/bindings'
+    files:
+     - 'C:/GitHub/platform-seeedboards/zephyr/boards/arm/xiao_nrf54l15/xiao_nrf54l15_nrf54l15_cpuapp.dts'
+     - 'C:/3.1.0/mater_light_bulb/sysbuild/mcuboot/app.overlay'
+    include-dirs:
+     - 'C:/ncs/v3.1.0/nrf/include'
+     - 'C:/ncs/v3.1.0/nrf/dts/common'
+     - 'C:/ncs/v3.1.0/nrf/dts/riscv'
+     - 'C:/ncs/v3.1.0/nrf/dts/arm'
+     - 'C:/ncs/v3.1.0/nrf/dts'
+     - 'C:/ncs/v3.1.0/bootloader/mcuboot/boot/zephyr/include'
+     - 'C:/ncs/v3.1.0/zephyr/include'
+     - 'C:/ncs/v3.1.0/zephyr/include/zephyr'
+     - 'C:/ncs/v3.1.0/zephyr/dts/common'
+     - 'C:/ncs/v3.1.0/zephyr/dts/vendor'
+     - 'C:/ncs/v3.1.0/zephyr/dts/rx'
+     - 'C:/ncs/v3.1.0/zephyr/dts/x86'
+     - 'C:/ncs/v3.1.0/zephyr/dts/xtensa'
+     - 'C:/ncs/v3.1.0/zephyr/dts/sparc'
+     - 'C:/ncs/v3.1.0/zephyr/dts/riscv'
+     - 'C:/ncs/v3.1.0/zephyr/dts/posix'
+     - 'C:/ncs/v3.1.0/zephyr/dts/arm64'
+     - 'C:/ncs/v3.1.0/zephyr/dts/arm'
+     - 'C:/ncs/v3.1.0/zephyr/dts/arc'
+     - 'C:/ncs/v3.1.0/zephyr/dts'
+    user-files:
+     - 'C:/3.1.0/mater_light_bulb/sysbuild/mcuboot/app.overlay'
+  kconfig:
+    extra-user-files:
+     - 'C:/ncs/v3.1.0/nrf/subsys/partition_manager/ext_flash_mcuboot_secondary.conf'
+    files:
+     - 'C:/GitHub/platform-seeedboards/zephyr/boards/arm/xiao_nrf54l15/xiao_nrf54l15_nrf54l15_cpuapp_defconfig'
+     - 'C:/3.1.0/mater_light_bulb/sysbuild/mcuboot/prj.conf'
+     - 'C:/ncs/v3.1.0/nrf/subsys/partition_manager/ext_flash_mcuboot_secondary.conf'
+     - 'C:/3.1.0/mater_light_bulb/xiao54/mcuboot/zephyr/.config.sysbuild'
+    user-files:
+     - 'C:/3.1.0/mater_light_bulb/sysbuild/mcuboot/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: 'C:/ncs/toolchains/b8b84efebd/opt/zephyr-sdk'
+  vendor-specific:
+    nordic:
+      svdfile: 'C:/ncs/v3.1.0/modules/hal/nordic/nrfx/mdk/nrf54l15_application.svd'
+  zephyr:
+    version: '4.1.99'
+    zephyr-base: 'C:/ncs/v3.1.0/zephyr'
+version: '0.1.0'

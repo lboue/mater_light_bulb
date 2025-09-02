@@ -1,0 +1,6 @@
+west:
+  command: C:\ncs\toolchains\b8b84efebd\opt\bin\Scripts\west build --build-dir c:/3.1.0/mater_light_bulb/xiao54
+    c:/3.1.0/mater_light_bulb --pristine --board xiao_nrf54l15/nrf54l15/cpuapp --
+    -DCONF_FILE=prj_release.conf -DBOARD_ROOT=c:/github/platform-seeedboards/zephyr;c:/3.1.0/mater_light_bulb
+  topdir: c:\ncs\v3.1.0
+  version: 1.4.0

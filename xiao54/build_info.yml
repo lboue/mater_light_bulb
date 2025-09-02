@@ -1,0 +1,25 @@
+cmake:
+  board:
+    name: 'xiao_nrf54l15'
+    path:
+     - 'C:/GitHub/platform-seeedboards/zephyr/boards/arm/xiao_nrf54l15'
+    qualifiers: 'nrf54l15/cpuapp'
+    revision: ''
+  images:
+   - name: 'mater_light_bulb'
+     source-dir: 'C:/3.1.0/mater_light_bulb'
+     type: 'MAIN'
+   - name: 'mcuboot'
+     source-dir: 'C:/ncs/v3.1.0/bootloader/mcuboot/boot/zephyr/'
+     type: 'BOOTLOADER'
+  kconfig:
+    files:
+     - 'C:/3.1.0/mater_light_bulb/xiao54/_sysbuild/empty.conf'
+     - 'c:/3.1.0/mater_light_bulb/sysbuild.conf'
+    user-files:
+     - 'c:/3.1.0/mater_light_bulb/sysbuild.conf'
+version: '0.1.0'
+west:
+  command: 'C:\ncs\toolchains\b8b84efebd\opt\bin\Scripts\west build --build-dir c:/3.1.0/mater_light_bulb/xiao54 c:/3.1.0/mater_light_bulb --pristine --board xiao_nrf54l15/nrf54l15/cpuapp -- -DCONF_FILE=prj_release.conf -DBOARD_ROOT=c:/github/platform-seeedboards/zephyr;c:/3.1.0/mater_light_bulb'
+  topdir: 'c:\ncs\v3.1.0'
+  version: '1.4.0'
